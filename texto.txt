@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Vaquinha Cívica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>✊ Vaquinha Cívica</h1>
+
+    <p class="descricao">
+      Arrecadação simbólica para apoiar ações cívicas, informativas
+      e custos relacionados à mobilização democrática.
+    </p>
+
+    <div class="info">
+      <p><strong>Meta:</strong> R$ 10.000,00</p>
+      <p><strong>Arrecadado:</strong> R$ <span id="arrecadado">0,00</span></p>
+    </div>
+
+    <!-- Barra de progresso -->
+    <div class="progresso-container">
+      <div class="progresso-barra" id="progressoBarra"></div>
+    </div>
+    <p class="porcentagem" id="porcentagem">0% da meta atingida</p>
+
+    <input type="number" id="valor" placeholder="Valor da contribuição (R$)">
+    <button onclick="doar()">Contribuir</button>
+
+    <p class="pix">
+      💳 PIX: <span id="pixEmail">Renan.commercial1@gmail.com</span>
+    </p>
+
+    <button class="copiar" onclick="copiarPix()">📋 Copiar PIX</button>
+
+<div class="qrcode-container">
+  <img id="qrcode" alt="QR Code PIX">
+  <p class="qrcode-text">Escaneie para pagar via PIX</p>
+</div>
+
+    <p class="aviso">
+      ⚠️ Esta é uma arrecadação de caráter simbólico e informativo.
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
